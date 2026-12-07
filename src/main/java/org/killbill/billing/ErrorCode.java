@@ -229,6 +229,7 @@ public enum ErrorCode {
     INVOICE_VOID_UPDATED(4031, "Cannot modify a Voided invoice: id=%s"),
     CAN_NOT_VOID_INVOICE_THAT_IS_REPAIRED(4032, "Invoice %s can not be voided. Another invoice contains credit (repair) items linked to it"),
     CAN_NOT_VOID_INVOICE_THAT_GENERATED_USED_CREDIT(4033, "Invoice %s can not be voided. Existing credit generated on this invoice has been used already."),
+    CAN_NOT_VOID_IMMUTABLE_COMMITTED_INVOICE(4034, "Invoice %s can not be voided. Invoices are configured to be immutable. Use item adjustments for corrections."),
 
     /*
      *
