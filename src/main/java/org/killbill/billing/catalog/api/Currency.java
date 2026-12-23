@@ -187,7 +187,8 @@ public enum Currency {
     ZWD("Z$"),
 
     // Alternative currencies
-    BTC("Ƀ");
+    BTC("Ƀ"),
+    XNO("Ӿ");
 
     private final String symbol;
 
